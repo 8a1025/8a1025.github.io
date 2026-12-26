@@ -1,12 +1,13 @@
 const phases = [
-  { name: "New Moon",             type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset 0 0 0 75px #141726" },
-  { name: "Waxing crescent",      type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset -28px 0 0 0 beige" },
+  { name: "New Moon",             type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset 0 0 0 150px #141726" },
+  { name: "Waxing crescent",      type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset -56px 0 0 0 beige" },
   { name: "First quarter",        type: "half",   bg: "linear-gradient(90deg, #141726 50%, beige 50%)", color: "#00ffb3" },
-  { name: "Waxing gibbous",       type: "shadow", bg: "beige",   color: "#00ffb3",    shadow: "inset 28px 0 0 0 #141726" },
+  { name: "Waxing gibbous",       type: "shadow", bg: "beige",   color: "#00ffb3",    shadow: "inset 56px 0 0 0 #141726" },
   { name: "Full Moon",            type: "shadow", bg: "beige",   color: "#00ffb3",    shadow: "inset 0 0 0 0 transparent" },
-  { name: "Waning gibbous",       type: "shadow", bg: "beige",   color: "#00ffb3",    shadow: "inset -28px 0 0 0 #141726" },
+  { name: "Waning gibbous",       type: "shadow", bg: "beige",   color: "#00ffb3",    shadow: "inset -56px 0 0 0 #141726" },
   { name: "Third (last) quarter", type: "half",   bg: "linear-gradient(90deg, beige 50%, #141726 50%)", color: "#00ffb3" },
-  { name: "Waning crescent",      type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset 28px 0 0 0 beige" }
+  { name: "Waning crescent",      type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset 56px 0 0 0 beige" },
+  { name: "New Moon",             type: "shadow", bg: "#141726", color: "#00ffb3", shadow: "inset 0 0 0 150px #141726" }
 ];
 
 const slider = document.getElementById("phases");

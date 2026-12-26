@@ -1,6 +1,24 @@
 h1{
-    color: blue;
+    color: black;
     text-align: center;
+}
+.titulo{
+    width: 500px;
+    height: 50px;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+.subtitulo{
+    width: 300px;
+    height: 35px;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
 }
 h2{
     text-align: center;
@@ -9,11 +27,11 @@ li{
     color: white;
 }
 p{
-    color: black;
+    color: gray;
 }
 .Moon{
-    width: 150px;
-    height: 150px;
+    width: 300px;
+    height: 300px;
     background-color: beige;
     border: 2px solid black;
     overflow: hidden;
@@ -36,6 +54,7 @@ p{
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
     border-radius: 10px;
 }
 body {
